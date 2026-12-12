@@ -1,7 +1,8 @@
 #include "sequence_logic.hpp"
 #include <iostream>
 
-namespace boretskii {
+namespace boretskii
+{
   int processSequence()
   {
     using std::cin;

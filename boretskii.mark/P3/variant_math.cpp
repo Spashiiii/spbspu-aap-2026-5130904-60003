@@ -1,7 +1,8 @@
 #include "variant_math.hpp"
 #include <algorithm>
 
-namespace boretskii {
+namespace boretskii
+{
   long long findMinSum(const int *matrix, std::size_t rows, std::size_t cols)
   {
     const int size = static_cast< int >(std::min(rows, cols));

@@ -1,7 +1,8 @@
 #include "string_logic.hpp"
 #include <cstddef>
 
-namespace boretskii {
+namespace boretskii
+{
   const size_t max_size_comb = 2048;
 
   char toLower(char c)

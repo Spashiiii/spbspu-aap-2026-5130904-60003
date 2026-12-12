@@ -2,7 +2,8 @@
 #define STRING_IO_HPP
 #include <cstddef>
 
-namespace boretskii {
+namespace boretskii
+{
   bool readString(char* buffer, size_t size);
 }
 
